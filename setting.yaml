@@ -1,0 +1,49 @@
+# ブラウザ設定
+browser:
+  # ヘッドレスモード（true: 非表示、false: 表示）
+  headless: false
+  
+  # ブラウザタイプ（chromium, firefox, webkit）
+  browser_type: chromium
+  
+  # ビューポートサイズ
+  viewport:
+    width: 1920
+    height: 1080
+
+# User-Agent設定
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+# タイムアウト設定（ミリ秒）
+timeout:
+  # ページ読み込みタイムアウト
+  navigation: 30000
+  
+  # 要素待機タイムアウト
+  element_wait: 10000
+  
+  # ネットワークアイドル待機タイムアウト
+  network_idle: 5000
+
+# プロキシ設定（オプション）
+# proxy:
+#   server: "http://proxy.example.com:8080"
+#   username: "user"
+#   password: "password"
+
+# クッキー設定（オプション）
+# cookies:
+#   - name: "session_id"
+#     value: "abc123"
+#     domain: ".example.com"
+#     path: "/"
+
+# スクリーンショット設定（オプション）
+# screenshot:
+#   # デフォルトの保存ディレクトリ
+#   default_dir: "screenshots"
+#   # デフォルトのファイル形式（png, jpeg）
+#   format: "png"
+#   # フルページスクリーンショット（true: 全ページ、false: ビューポートのみ）
+#   full_page: false
+
